@@ -1,4 +1,4 @@
-Welcome to the ryhma5-testing-course-assignments wiki!
+## Ryhmä 5 harjoitukset
 
 |  Tehtävä |  URL  |
 |:--------:|-------|
